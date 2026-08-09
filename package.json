@@ -1,0 +1,20 @@
+{
+  "name": "@ares/media",
+  "version": "1.0.0",
+  "description": "Media files for aReS",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rstefani87info/ares-media.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rstefani87info/ares-media.git/issues"
+  },
+  "homepage": "https://github.com/rstefani87info/ares-media.git#readme"
+}
